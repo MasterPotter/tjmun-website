@@ -4,8 +4,11 @@
  * Loaded last on every page. Owns the tokens (color + type) and the shared chrome:
  * header, footer, subpage hero, breadcrumb, links, focus.
  *
- * Type: Libre Caslon Display for h1-h3 (display face, regular weight only - it has no
- * bold, so weight synthesis is switched off), Libre Franklin for body text, UI and h4-h6.
+ * Type hierarchy: headers are thick, subheaders are thin.
+ *   h1-h3 (headers)     Libre Caslon Text 700
+ *   h4-h6 (subheaders)  Libre Franklin 400
+ *   body, UI            Libre Franklin 400-600
+ *   wordmark only       Libre Caslon Display 400 (no bold exists, so synthesis is off)
  */
 
 :root {
@@ -22,7 +25,8 @@
   --tj-placard: #f8d34b; /* announcement banner only */
 
   /* Type */
-  --tj-serif: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --tj-serif: "Libre Caslon Text", Georgia, serif;
+  --tj-display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
   --tj-sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
 
   /* Bridge the older stylesheets onto the tokens (main.css, landing-new.css, home.css) */
@@ -32,7 +36,7 @@
   --font-heading: var(--tj-serif);
   --font-body: var(--tj-sans);
   --font-label: var(--tj-sans);
-  --heading-weight: 400;
+  --heading-weight: 700;
   --heading-tracking: 0;
   --color-default: var(--tj-ink);
   --color-primary: var(--tj-blue);
@@ -71,16 +75,16 @@ h1,
 h2,
 h3 {
   font-family: var(--tj-serif);
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
   text-wrap: balance;
 }
 h4,
 h5,
 h6 {
   font-family: var(--tj-sans);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0;
 }
 
@@ -110,7 +114,7 @@ a:hover {
 
 /* ---------- Header + navigation ---------- */
 .header .logo h1 {
-  font-family: var(--tj-serif);
+  font-family: var(--tj-display);
   font-weight: 400;
   letter-spacing: 0.01em;
 }
@@ -144,7 +148,7 @@ a:hover {
 }
 .breadcrumbs .page-header h2 {
   font-family: var(--tj-serif) !important;
-  font-weight: 400 !important;
+  font-weight: 700 !important;
   font-size: clamp(2.9rem, 6.6vw, 5.2rem) !important;
   line-height: 1 !important;
 }
@@ -205,7 +209,7 @@ a:hover {
 .section-header h2,
 .section-title h2 {
   font-family: var(--tj-serif);
-  font-weight: 400;
+  font-weight: 700;
   color: var(--tj-navy);
 }
 
@@ -227,14 +231,14 @@ a:hover {
   font-size: 15px;
 }
 .footer .footer-info .logo span {
-  font-family: var(--tj-serif);
+  font-family: var(--tj-display);
   font-weight: 400;
   font-size: 2.1rem;
   letter-spacing: 0.01em;
 }
 .footer h4 {
   font-family: var(--tj-sans);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: 0.01em;
 }
 .footer .footer-links ul a {

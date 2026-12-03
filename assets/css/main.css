@@ -735,7 +735,7 @@ section {
 
 .about .content ul h5 {
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 400;
   color: #19335c;
 }
 
@@ -1356,7 +1356,7 @@ section {
 }
 
 .team .member h4 {
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 2px;
   font-size: 18px;
 }
@@ -1538,7 +1538,7 @@ section {
 .contact .info-item h4 {
   padding: 0;
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 400;
   margin-bottom: 5px;
   color: var(--color-secondary);
 }
@@ -1590,7 +1590,7 @@ section {
 
 .service-details h4 {
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--color-secondary);
 }
 
@@ -1798,7 +1798,7 @@ li {
 
 .footer h4 {
   font-size: 16px;
-  font-weight: bold;
+  font-weight: 400;
   position: relative;
   padding-bottom: 12px;
 }

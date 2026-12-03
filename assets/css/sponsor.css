@@ -5,7 +5,7 @@
 }
 
 #header .logo h1 {
-  font-family: var(--tj-serif) !important;
+  font-family: var(--tj-display) !important;
 }
 
 #header .navbar a,
@@ -33,7 +33,7 @@
 .sponsor-page h2,
 .sponsor-page h3 {
   font-family: var(--tj-serif);
-  font-weight: 400;
+  font-weight: 700;
 }
 
 .sponsor-page p,
