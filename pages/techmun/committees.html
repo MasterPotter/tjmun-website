@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:wght@400;700&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
       rel="stylesheet"
     />
 
@@ -89,132 +89,336 @@
         </nav>
       </div>
       <section class="container committee-list" aria-labelledby="committees-heading">
-        <h2 id="committees-heading">TechMUN XXXIV Committees</h2>
-        <div class="row g-5">
-          <div class="col-lg-6" id="middle-school">
-            <h3>Middle School Committees</h3>
-            <h4>General Assemblies</h4>
-            <ul>
-              <li>
-                <a href="/pages/techmun/committees/middle-school/ms-ga/SOCHUM.html"
-                  >Social, Humanitarian, and Cultural Committee (SOCHUM)</a
+        <header class="committee-intro">
+          <h2 id="committees-heading">TechMUN XXXIV Committees</h2>
+          <nav class="committee-jump" aria-label="Committee groups">
+            <a href="#ms-general">Middle School General Assemblies</a>
+            <a href="#ms-specialized">Middle School Specialized Committees</a>
+            <a href="#ms-crisis">Middle School Crisis Committees</a>
+            <a href="#hs-general">High School General Assemblies</a>
+            <a href="#hs-specialized">High School Specialized Committees</a>
+            <a href="#hs-crisis">High School Crisis Committees</a>
+          </nav>
+        </header>
+        <div class="committee-level" id="middle-school">
+          <h3 class="committee-level-title">Middle School Committees</h3>
+          <section class="committee-group" id="ms-general" aria-labelledby="ms-general-title">
+            <h4 class="committee-group-title" id="ms-general-title">General Assemblies</h4>
+            <p class="committee-group-desc">Large general assembly-style committees</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-ga/SOCHUM.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/960px-United_Nations_General_Assembly_Hall_%283%29.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Social, Humanitarian, and Cultural Committee (SOCHUM)</span
                 >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/middle-school/ms-ga/NATO.html"
-                  >North Atlantic Treaty Organization (NATO)</a
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-ga/NATO.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2018_NATO_Summit_in_Brussels_%2829510554308%29.jpg/960px-2018_NATO_Summit_in_Brussels_%2829510554308%29.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">North Atlantic Treaty Organization (NATO)</span>
+              </a>
+            </div>
+          </section>
+          <section
+            class="committee-group"
+            id="ms-specialized"
+            aria-labelledby="ms-specialized-title"
+          >
+            <h4 class="committee-group-title" id="ms-specialized-title">Specialized Committees</h4>
+            <p class="committee-group-desc">Small committees with distinct committee procedures</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-spec/Y2K.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Y2K_Bug_%284638150610%29.jpg/960px-Y2K_Bug_%284638150610%29.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">The Y2K Era</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-spec/Deep-Sea-Mining.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/MARUM_Schwarzer_Raucher.jpg/960px-MARUM_Schwarzer_Raucher.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">Deep Sea Mining, 2243</span>
+              </a>
+            </div>
+          </section>
+          <section class="committee-group" id="ms-crisis" aria-labelledby="ms-crisis-title">
+            <h4 class="committee-group-title" id="ms-crisis-title">Crisis Committees</h4>
+            <p class="committee-group-desc">Small committees with full crisis elements</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-crisis/How-to-Train-Your-Dragon.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/How_to_Train_Your_Dragon_logo.svg/960px-How_to_Train_Your_Dragon_logo.svg.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">How to Train Your Dragon</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/middle-school/ms-crisis/Odyssey.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/TheOdysseyMovie2026Logo.png/960px-TheOdysseyMovie2026Logo.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Somebody Get These Beggars Out Of Here: The Odyssey</span
                 >
-              </li>
-            </ul>
-            <h4>Specialized Committees</h4>
-            <ul>
-              <li>
-                <a href="/pages/techmun/committees/middle-school/ms-spec/Y2K.html">The Y2K Era</a>
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/middle-school/ms-spec/Deep-Sea-Mining.html"
-                  >Deep Sea Mining, 2243</a
+              </a>
+            </div>
+          </section>
+        </div>
+        <div class="committee-level" id="high-school">
+          <h3 class="committee-level-title">High School Committees</h3>
+          <section class="committee-group" id="hs-general" aria-labelledby="hs-general-title">
+            <h4 class="committee-group-title" id="hs-general-title">General Assemblies</h4>
+            <p class="committee-group-desc">Large general assembly-style committees</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-ga/ECOFIN.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/IMF_building_HR.jpg/960px-IMF_building_HR.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Economic and Financial Affairs Council (ECOFIN)</span
                 >
-              </li>
-            </ul>
-            <h4>Crisis Committees</h4>
-            <ul>
-              <li>
-                <a
-                  href="/pages/techmun/committees/middle-school/ms-crisis/How-to-Train-Your-Dragon.html"
-                  >How to Train Your Dragon</a
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-ga/UNFF.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg/960px-CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">United Nations Forum on Forests (UNFF)</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-ga/ICPD.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Crowded_Cairo_%28174989789%29.jpeg/960px-Crowded_Cairo_%28174989789%29.jpeg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >International Conference on Population and Development (1994)</span
                 >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/middle-school/ms-crisis/Odyssey.html"
-                  >Somebody Get These Beggars Out Of Here: The Odyssey</a
+              </a>
+            </div>
+          </section>
+          <section
+            class="committee-group"
+            id="hs-specialized"
+            aria-labelledby="hs-specialized-title"
+          >
+            <h4 class="committee-group-title" id="hs-specialized-title">Specialized Committees</h4>
+            <p class="committee-group-desc">Small committees with distinct committee procedures</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-spec/Dance-Moms.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Dance_Moms_logo.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">Everyone’s Replaceable: Dance Moms</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-spec/Fictional-Creatures.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Morgan_M.81%2C_f.036v-grifes.jpg/960px-Morgan_M.81%2C_f.036v-grifes.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">Council of Fictional Creatures</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-spec/Dancing-Plague.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dance_at_Molenbeek.jpg/960px-Dance_at_Molenbeek.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">Dancing Plague of 1518</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-spec/Ivy-League.html"
+              >
+                <div class="committee-card-img">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nassau_Hall_Princeton.JPG/960px-Nassau_Hall_Princeton.JPG"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Welcome to the Big Leagues: Ivy League, 2045</span
                 >
-              </li>
-            </ul>
-          </div>
-          <div class="col-lg-6" id="high-school">
-            <h3>High School Committees</h3>
-            <h4>General Assemblies</h4>
-            <ul>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-ga/ECOFIN.html"
-                  >Economic and Financial Affairs Council (ECOFIN)</a
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-spec/Ad-Hoc-Spec.html"
+              >
+                <div class="committee-card-img committee-card-img--text" aria-hidden="true">
+                  Ad Hoc
+                </div>
+                <span class="committee-card-title"
+                  >Ad Hoc Specialized Committee of the Secretary-General</span
                 >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-ga/UNFF.html"
-                  >United Nations Forum on Forests (UNFF)</a
+              </a>
+            </div>
+          </section>
+          <section class="committee-group" id="hs-crisis" aria-labelledby="hs-crisis-title">
+            <h4 class="committee-group-title" id="hs-crisis-title">Crisis Committees</h4>
+            <p class="committee-group-desc">Small committees with full crisis elements</p>
+            <div class="committee-grid">
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/Hamilton.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Hamilton_Star.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">The Room Where It Happens: Hamilton</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/Tintin.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/7/7f/The_adventures_of_tintin_logo.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Nobody Takes My Ship: The Adventures of Tintin</span
                 >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-ga/ICPD.html"
-                  >International Conference on Population and Development (1994)</a
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/Hells-Kitchen.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hell%27s_Kitchen_%28cooking_show%29_logo.svg/960px-Hell%27s_Kitchen_%28cooking_show%29_logo.svg.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title"
+                  >Yes, Chef!: Hell’s Kitchen (Double Delegation)</span
                 >
-              </li>
-            </ul>
-            <h4>Specialized Committees</h4>
-            <ul>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-spec/Dance-Moms.html"
-                  >Everyone’s Replaceable: Dance Moms</a
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/JCC-Jane-Street.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jane_Street_Capital_Logo.svg/960px-Jane_Street_Capital_Logo.svg.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">JCC Greed is Good: Jane Street</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/JCC-Citadel-Securities.html"
+              >
+                <div class="committee-card-img committee-card-img--logo">
+                  <img
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Citadel_Securities_logo_%282026%29.svg/960px-Citadel_Securities_logo_%282026%29.svg.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+                <span class="committee-card-title">JCC Greed is Good: Citadel Securities</span>
+              </a>
+              <a
+                class="committee-card"
+                href="/pages/techmun/committees/high-school/hs-crisis/Ad-Hoc-Crisis.html"
+              >
+                <div class="committee-card-img committee-card-img--text" aria-hidden="true">
+                  Ad Hoc
+                </div>
+                <span class="committee-card-title"
+                  >Ad Hoc Crisis Committee of the Secretary-General</span
                 >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-spec/Fictional-Creatures.html"
-                  >Council of Fictional Creatures</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-spec/Dancing-Plague.html"
-                  >Dancing Plague of 1518</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-spec/Ivy-League.html"
-                  >Welcome to the Big Leagues: Ivy League, 2045</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-spec/Ad-Hoc-Spec.html"
-                  >Ad Hoc Specialized Committee of the Secretary-General</a
-                >
-              </li>
-            </ul>
-            <h4>Crisis Committees</h4>
-            <ul>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-crisis/Hamilton.html"
-                  >The Room Where It Happens: Hamilton</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-crisis/Tintin.html"
-                  >Nobody Takes My Ship: The Adventures of Tintin</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-crisis/Hells-Kitchen.html"
-                  >Yes, Chef!: Hell’s Kitchen (Double Delegation)</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-crisis/JCC-Jane-Street.html"
-                  >JCC Greed is Good: Jane Street</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/pages/techmun/committees/high-school/hs-crisis/JCC-Citadel-Securities.html"
-                  >JCC Greed is Good: Citadel Securities</a
-                >
-              </li>
-              <li>
-                <a href="/pages/techmun/committees/high-school/hs-crisis/Ad-Hoc-Crisis.html"
-                  >Ad Hoc Crisis Committee of the Secretary-General</a
-                >
-              </li>
-            </ul>
-          </div>
+              </a>
+            </div>
+          </section>
         </div>
       </section>
     </main>
