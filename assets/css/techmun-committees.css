@@ -67,14 +67,8 @@
   text-transform: uppercase;
 }
 
-.committee-group-desc {
-  margin: 10px 0 24px;
-  text-align: center;
-  color: var(--tj-muted);
-  font-style: italic;
-}
-
 .committee-grid {
+  margin-top: 28px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -105,14 +99,24 @@
   object-fit: cover;
 }
 
-/* Logos sit whole on white instead of being cropped. */
-.committee-card-img--logo {
-  padding: 12%;
-  background: var(--tj-white);
-  border: 1px solid var(--tj-rule);
+/* Posters keep their own shape: the box shrinks to the poster, so no grey shows. */
+.committee-card-img--poster {
+  background: none;
 }
 
-.committee-card-img--logo img {
+.committee-card-img--poster img {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Show logos stand on their own, with no box behind them. */
+.committee-card-img--bare {
+  padding: 10%;
+  background: none;
+}
+
+.committee-card-img--bare img {
   object-fit: contain;
 }
 
@@ -139,6 +143,13 @@
 .committee-card:hover .committee-card-title,
 .committee-card:focus-visible .committee-card-title {
   color: var(--tj-blue);
+}
+
+/* Groups with only two committees get larger cards so the row fills out more. */
+@media (min-width: 992px) {
+  .committee-grid:has(> .committee-card:nth-child(2):last-child) .committee-card {
+    flex-basis: 42%;
+  }
 }
 
 @media (max-width: 991px) {
